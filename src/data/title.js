@@ -18,9 +18,9 @@ const navBar = [
 ];
 
 const description = [
-  "Software Development Engineer",
+  "Software Engineer",
   "Cloud & Serverless AWS Engineer",
-  "AI & Data Pipeline Developer",
+  "AI / LLM Application Developer",
   "Backend & API Developer",
   "AWS Certified Solutions Architect",
 ];
